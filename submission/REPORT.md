@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Giữ ngưỡng chuẩn theo `BENCHMARK.md`: `min_net_gain = 4` (+10 pp trên 40 cặp val để lọc cải thiện ngẫu nhiên), `max_broken = 2` (giới hạn số bài bị làm hỏng), `max_protected_broken = 0` và `max_critical = 0` (không chấp nhận hồi quy ở tác vụ quan trọng hay lỗi nghiêm trọng), `max_token_increase_pct = 20` (ngăn nhồi ngữ cảnh quá mức), `require_significance = false` với `alpha = 0.10` (luôn báo cáo p-value McNemar và CI 90% để đối chiếu), và `smoke_required = 3` (đủ 3/3 smoke test trước khi chuyển `ACTIVE`). |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
