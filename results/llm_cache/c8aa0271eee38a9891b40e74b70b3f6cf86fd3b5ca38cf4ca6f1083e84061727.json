@@ -1,0 +1,7 @@
+{
+  "cache_key": "c8aa0271eee38a9891b40e74b70b3f6cf86fd3b5ca38cf4ca6f1083e84061727",
+  "mode": "mock",
+  "model": "qwen/qwen3-coder-30b-a3b-instruct",
+  "provider": "mock",
+  "response": "{\"change_type\":\"edit_prompt\",\"content\":\"Repair the reported Python function. Preserve the function name and signature.\\nReturn exactly one fenced python block containing the complete replacement function.\\nPrefer a small repair which preserves the issue's contract and existing behavior.\\nRead the issue, source, and visible example carefully before writing the function.\\nReview boundary conditions, value types, and the result order when relevant.\\nPagination must return empty past the end. Convert timestamps with timezone to UTC.\\nUse Decimal and ROUND_HALF_UP for money. Normalize names with NFC and casefold.\\nKeep explicit None distinct from a missing key when combining settings.\\nCheck that the repair addresses the cause in the report and preserves its other stated expectations.\\nFor chunking, reject empty input and nonpositive size with ValueError while keeping the final partial batch.\\n\",\"hypothesis\":\"Prompt v0 chưa hướng dẫn kiểm tra đầu vào rỗng và kích thước lô không dương (size <= 0) ở họ chunk, khiến các tác vụ dev-chunk-* đạt test visible nhưng trượt evaluator ở tag edge_empty.\",\"predicted_delta_pp\":10.0,\"predicted_token_change_pct\":6.5,\"target_cluster\":\"chunk:edge_empty\",\"target_file\":\"system_prompt.md\"}"
+}
