@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "Prompt v0 chưa hướng dẫn kiểm tra đầu vào rỗng và kích thước lô không dương (size <= 0) ở họ chunk, khiến các tác vụ dev-chunk-* đạt test visible nhưng trượt evaluator ở tag edge_empty.",
+  "lesson": "For chunking, reject empty input and nonpositive size with ValueError while keeping the final partial batch.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 10.0,
+  "predicted_token_change_pct": 6.5
 }
